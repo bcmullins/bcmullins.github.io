@@ -10,6 +10,68 @@
 #   type:
 #   era:
 
+
+# Utterly Incomplete Look to Research from 1876
+
+- title: "The Future of Political Economy"
+  author: "William Stanley Jevons"
+  publication: "The Fortnightly Review"
+  year: 1876
+  context: "Utterly Incomplete Look to Research from 1876"
+  contextlink: "research-from-1876#the-future-of-political-economy"
+  url: "https://archive.org/details/fortnightly03unkngoog/page/616/mode/2up?view=theater"
+  commentary: "A defense of the mathematical approach to economics amid the rise of the historical school."
+  tags: [Economics]
+  type: "Article"
+  era: "1870s"
+
+- title: "Economic Science in America, 1776-1876"
+  author: "Charles F. Dunbar"
+  publication: "North American Review"
+  year: 1876
+  context: "Utterly Incomplete Look to Research from 1876"
+  contextlink: "research-from-1876#economic-science-in-america-1776-1876"
+  url: "https://www.jstor.org/stable/25109963"
+  commentary: "The United States presents a bit of a paradox: the country grew significantly in both population and material prosperity, yet contributed next to nothing in advancing economic thought."
+  tags: [Economics]
+  type: "Article"
+  era: "1870s"
+
+- title: "The Origin and Meaning of Geometrical Axioms"
+  author: "Hermann von Helmholtz"
+  publication: "Mind"
+  year: 1876
+  context: "Utterly Incomplete Look to Research from 1876"
+  contextlink: "research-from-1876#the-origin-and-meaning-of-geometrical-axioms"
+  url: "https://www.jstor.org/stable/2246591"
+  commentary: "Contrary to Kant, Helmholtz holds that our Euclidean intuition is not a fixed, innate grid, but a learned habit built from bodily movement and experience with rigid bodies. Given this, we can conceptualize and even perceive non-Euclidean geometries."
+  tags: [Philosophy, Mathematics]
+  type: "Article"
+  era: "1870s"
+
+- title: "Flatland: A Romance of Many Dimensions"
+  author: "Edwin A. Abbott"
+  year: 1884
+  context: "Utterly Incomplete Look to Research from 1876"
+  contextlink: "research-from-1876#the-origin-and-meaning-of-geometrical-axioms"
+  url: "https://archive.org/details/flatlandromanceo00abbouoft/page/n5/mode/2up"
+  commentary: "A satirical tale exploring the concepts of space and dimension through a rigid, Victorian two-dimensional world."
+  tags: [Fiction, Mathematics]
+  type: "Book"
+  era: "1880s"
+
+- title: "Lincoln's Plans of Reconstruction"
+  author: "Allan Bowie Magruder"
+  publication: "The Atlantic"
+  year: 1876
+  context: "Utterly Incomplete Look to Research from 1876"
+  contextlink: "research-from-1876#lincolns-plans-of-reconstruction"
+  url: "https://www.theatlantic.com/magazine/archive/1876/01/lincolns-plans-of-reconstruction/514598/"
+  commentary: "In 1865, prior to surrender, Lincoln met with former Supreme Court Justice and present Secretary of War for the Confederacy John A. Campbell, who implored him to be lenient and seek unity with the south, which Lincoln agreed was a prudent policy."
+  tags: [History, International Relations]
+  type: "Article"
+  era: "1870s"
+
 # Mind at 150
 
 - title: "Philosophy at Oxford"
