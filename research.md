@@ -11,7 +11,8 @@ permalink: /projects/
 - [AIM]({{ site.baseurl }}{% link _posts/2022-03-20-aim-synthetic-data.md %}) (VLDB 2022), a mechanism for generating private synthetic data for discrete tabular datasets that's state-of-the-art across several error metrics. 
 - [JAM-PGM]({{ site.baseurl }}{% link _posts/2024-03-21-jam-synthetic-data.md %}) (AISTATS 2024), a private synthetic data mechanism that incorporates public data to reduce error and better utilize the privacy budget.
 - [GReM-MLE and GReM-LNN]({{ site.baseurl }}{% link _posts/2024-10-04-gremlnn.md %}) (NeurIPS 2024), two mechanisms for reconstructing answers to noisy marginals from residuals. 
-- [AIM+GReM]() (AISTATS 2026), a framework for marginal query answering that combines methods developed for AIM with GReM-MLE reconstruction to achieve state-of-the-art error for large data domains.
+- [AIM+GReM]({{ site.baseurl }}{% link _posts/2026-03-25-fast-private-adaptive-queries.md %}) (AISTATS 2026), a mechanism for marginal query answering that combines methods developed for AIM with GReM-MLE reconstruction to achieve state-of-the-art error for large data domains.
+- [PACE-GGM]({{ site.baseurl }}{% link _posts/2026-09-18-private-adaptive-covariance-estimation.md %}) (NeurIPS 2026), an iterative and adaptive mechanism for private covariance estimation. 
 
 ## Topology and Explainable Machine Learning
 
@@ -26,10 +27,10 @@ Rule-based explanations provide human-interpretable reasons for a classifier's b
 
 This project looks at research from years past. I survey a handful of books and articles in a particular year from math, economics, philosophy, international relations, and other interesting topics. 
 
-Current years:
 [1823]({{ site.baseurl }}{% link _posts/2023-12-28-research-from-1823.md %}) &#8729;
 [1824]({{ site.baseurl }}{% link _posts/2024-12-29-research-from-1824.md %}) &#8729;
-[1825]({{ site.baseurl }}{% link _posts/2025-04-21-research-from-1825.md %}) &#8759;
+[1825]({{ site.baseurl }}{% link _posts/2025-04-21-research-from-1825.md %}) &#8729;
+[1826]({{ site.baseurl }}{% link _posts/2026-07-01-research-from-1826.md %}) &#8759;
 [1873]({{ site.baseurl }}{% link _posts/2023-11-14-research-from-1873.md %}) &#8729;
 [1874]({{ site.baseurl }}{% link _posts/2024-11-22-research-from-1874.md %}) &#8729;
 [1875]({{ site.baseurl }}{% link _posts/2025-09-07-research-from-1875.md %}) &#8759;
@@ -58,4 +59,4 @@ This project was a collaboration with colleagues at the [Fiscal Research Center]
 
 ___
 
-Updated: 06/24
+Updated: 10/26
