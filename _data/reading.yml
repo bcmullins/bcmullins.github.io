@@ -10,6 +10,39 @@
 #   type:
 #   era:
 
+# Interesting Books from 2026
+
+- title: "The Philosophical Breakfast Club: Four Remarkable Friends Who Transformed Science and Changed the World"
+  author: "Laura J. Snyder"
+  year: 2011
+  context: "Interesting Books from 2026"
+  contextlink: "interesting-books-2026#the-philosophical-breakfast-club-four-remarkable-friends-who-transformed-science-and-changed-the-world"
+  commentary: "Four Cambridge students in the early nineteenth century changed the enterprise of science through by scaling the heights of prestigious institutions, founding new scientific societies, making new discoveries and practical inventions, and publishing on scientific methodology."
+  tags: [Philosophy]
+  type: "Book"
+  era: "2010s"
+
+- title: "The King in Yellow"
+  author: "Robert W. Chambers"
+  year: 1895
+  context: "Interesting Books from 2026"
+  contextlink: "interesting-books-2026#the-king-in-yellow"
+  url: "https://archive.org/details/kinginyellow00chamuoft/page/n5/mode/2up"
+  commentary: "A collection of short stories varying from weird to romance, many featuring a mysterious play called 'The King in Yellow' that drives its readers to madness."
+  tags: [Fiction]
+  type: "Book"
+  era: "1890s"
+
+- title: "Philosophy of the Recent Past"
+  author: "Ralph Barton Perry"
+  year: 1926
+  context: "Interesting Books from 2026"
+  contextlink: "interesting-books-2026#philosophy-of-the-recent-past"
+  url: "https://archive.org/details/philosophyofrece00perr/page/n5/mode/2up"
+  commentary: "Chronicles intellectual thought in the late nineteenth and early twentieth centuries as a battle between naturalism and spiritualism."
+  tags: [Philosophy]
+  type: "Book"
+  era: "1920s"
 
 # Utterly Incomplete Look to Research from 1876
 
