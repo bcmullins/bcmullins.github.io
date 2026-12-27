@@ -10,6 +10,20 @@
 #   type:
 #   era:
 
+# New Paper - PRIME: A Modular Approach for Private Synthetic Data
+- title: "An Optimal and Scalable Matrix Mechanism for Noisy Marginals under Convex Loss Functions"
+  author: "Yingtai Xiao, Guanlin He, Danfeng Zhang, and Daniel Kifer"
+  year: 2023
+  publication: "NeurIPS Proceedings"
+  context: "New Paper - PRIME: A Modular Approach for Private Synthetic Data"
+  contextlink: "prime-synthetic-data"
+  url: "https://arxiv.org/abs/2305.08175v1"
+  commentary: "Introduces a new matrix mechanism for privately answering marginal (counting) queries utilizing a class of queries called residuals that allow for efficient computation and marginal reconstruction."
+  tags: [Privacy]
+  type: "Article"
+  era: "2020s"
+
+
 # Interesting Books from 2026
 
 - title: "The Philosophical Breakfast Club: Four Remarkable Friends Who Transformed Science and Changed the World"

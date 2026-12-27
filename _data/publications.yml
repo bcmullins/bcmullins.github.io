@@ -8,6 +8,8 @@
   venue: Advances in Neural Information Processing Systems (NeurIPS)
   year: 2026
   link: https://neurips.cc/virtual/2026/loc/sydney/poster/153567
+  summary: prime-synthetic-data
+  code: https://github.com/Miguel-Fuentes/PRIME
 
 - title: Private Adaptive Covariance Estimation via Gaussian Graphical Models
   authors:
